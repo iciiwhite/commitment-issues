@@ -18,3 +18,4 @@ func main() {
 
 	profile := GenerateProfile(stats)
 	PrintProfile(profile, stats)
+}
